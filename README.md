@@ -345,7 +345,7 @@ Description & Overview
 This report documents the practical security analysis executed during Week 2 (W2-PM1 and W2-PM5) under the Networkwalks Cybersecurity Internship Program. All testing was executed in full compliance with explicit authorization within scoped target environments (networkwalks.com and isolated virtual lab subnets). The primary objective was to perform passive and active domain reconnaissance, gather target infrastructure metadata, discover active hosts on local subnets, analyze host routing, map network topology, and extract physical MAC identifiers via ARP table interrogation. Unapproved distribution or misuse of this technical data is strictly prohibited.
 
 1. Document Metadata & Scope
-Pentester Name: Rushna Imran (Cybersecurity Professional)
+Pentester Name: Murtallis Marcus Roux (Cybersecurity Professional)
 Program / Batch: Networkwalks Cybersecurity Internship
 Date: November 2026
 Modules Completed: W2-PM1 (Multiple Kali Tools), W2-PM5 (Zenmap Subnet Scanning)
